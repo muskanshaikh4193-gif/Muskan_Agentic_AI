@@ -1,0 +1,5 @@
+GDPR Article 32 – Security of Processing
+
+Organizations must implement appropriate technical and organizational measures
+to ensure a level of security appropriate to the risk, including encryption,
+access control, and regular security testing.

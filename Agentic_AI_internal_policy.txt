@@ -1,0 +1,5 @@
+
+Internal Information Security Policy
+
+The organization ensures basic access controls for systems.
+Regular security audits are conducted annually.
